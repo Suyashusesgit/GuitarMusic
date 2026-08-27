@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stage-onyx: #0B0C10;
+  --color-saffron-blaze: #FF9933;
+  --color-hot-magenta: #FF007F;
+  --color-emerald-green: #50C878;
+}
